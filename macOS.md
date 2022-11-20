@@ -1,4 +1,4 @@
-Skip Steps 1 and 2 if you already installed Python 3 and Git on macOS.
+Skip Steps 1 and 2 if you already installed Python 3 and Git on macOS using the `xcode-select install` command.
 
 ### 1. Install Python
 
