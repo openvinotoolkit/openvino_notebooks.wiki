@@ -46,7 +46,7 @@ python -m pip install --upgrade pip wheel setuptools
 pip install -r requirements.txt
 ```
 
-## 8. Launch the Notebooks!
+## 8. Launch the Notebooks on Chrome or Firefox!
 
 To launch a single notebook, like the Monodepth notebook
 
@@ -63,7 +63,8 @@ jupyter lab notebooks
 In Jupyter Lab, select a notebook from the file browser using the left sidebar. Each notebook is located in a subdirectory within the `notebooks` directory.
 
 ## Troubleshooting
-
+* For the webcam notebooks, please use Chrome/Firefox as the browser. Otherwise, you will notice flickering with Safari. 
+* The built-in webcam performance is very poor and have significant drop frame issues. The workaround is to use other webcams or create a virtual webcam with OBS (https://obsproject.com/). 
 * If you have Apple M1, please see the [community discussion page](https://github.com/openvinotoolkit/openvino_notebooks/discussions/10) about using Rosetta* 2. For example, there are known issues with the use of model optimizer, and thus you may need to convert the model on x86 machines in prior.
 
 * If you use Anaconda or Miniconda, see the [[Conda]] wiki page.
