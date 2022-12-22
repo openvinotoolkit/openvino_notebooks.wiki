@@ -1,6 +1,6 @@
 ## 1. Install Python, Git and GPU drivers (optional)
 
-You may need to install some additional libraries on Ubuntu Linux. These steps work on a clean install of Ubuntu Desktop 20.04, and should also work on Ubuntu 18.04 and 20.10, and on Ubuntu Server.
+You may need to install some additional libraries on Ubuntu Linux. These steps work on a clean install of Ubuntu Desktop 20.04, and should also work on Ubuntu 22.04 and 20.10, and on Ubuntu Server.
 
 ```
 sudo apt-get update
@@ -75,7 +75,7 @@ In Jupyter Lab, select a notebook from the file browser using the left sidebar. 
 
 ## Troubleshooting
 
-* On Ubuntu 18.04, `python3-dev` installs the required libraries for the system default version of Python.  On Ubuntu 18 this is Python 3.6,  on Ubuntu 20.04, Python 3.8.  If you also installed other versions of Python, it is recommended to use the full path the to system default Python: `/usr/bin/python3.6 -m venv openvino_env` on Ubuntu 18, `/usr/bin/python3.8 -m venv openvino_env` on Ubuntu 20.
+* The system default version of Python on Ubuntu 20.04 is Python 3.8, on Ubuntu 22.04 - 3.10.  If you also installed other versions of Python, it is recommended to use the full path the to system default Python: `/usr/bin/python3.8 -m venv openvino_env` on Ubuntu 20, `/usr/bin/python3.10 -m venv openvino_env` on Ubuntu 22.
 
 * If you use Anaconda or Miniconda, see the [[Conda]] wiki page.
 
