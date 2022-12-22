@@ -4,7 +4,7 @@ Skip Steps 1 and 2 if you already installed Python3 and Git on Windows.
 
 > **NOTE:** The version of Python that is available in the Microsoft Store is not recommended. It may require installation of additional packages to work well with OpenVINO and the notebooks.
 
-* Download a Python installer from python.org. Choose Python 3.7, 3.8 or 3.9 and make sure to pick a 64 bit version. For example, this 3.8 installer: 
+* Download a Python installer from python.org. Choose Python 3.7, 3.8, 3.9 or 3.10 and make sure to pick a 64 bit version. For example, this 3.8 installer: 
 https://www.python.org/ftp/python/3.8.8/python-3.8.8-amd64.exe
 * Double click on the installer to run it, and follow the steps in the installer. **Check the box to add Python to your PATH**, and to install `py`. At the end of the installer, there is an option to disable the PATH length limit. It is recommended to click this.
 
@@ -15,7 +15,7 @@ https://www.python.org/ftp/python/3.8.8/python-3.8.8-amd64.exe
 
 ## 3. Install C++ Redistributable (For Python 3.8)
 
-This step can be skipped for Python 3.6 and 3.7
+This step can be skipped for Python 3.7
 
 * Download [Microsoft Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x64.exe).
 * Double click on the installer to run it, and follow the steps in the installer.
