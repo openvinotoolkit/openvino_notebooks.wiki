@@ -2,7 +2,7 @@ Skip Steps 1 and 2 if you already installed Python 3 and Git on macOS using the 
 
 ### 1. Install Python
 
-* Download a Python installer from python.org. Choose Python 3.7, 3.8 or 3.9. For example, this 3.7 installer: https://www.python.org/ftp/python/3.7.9/python-3.7.9-macosx10.9.pkg
+* Download a Python installer from python.org. Choose Python 3.7, 3.8, 3.9 or 3.10. For example, this 3.7 installer: https://www.python.org/ftp/python/3.7.9/python-3.7.9-macosx10.9.pkg
 * Double click on the installer to run it, and follow the steps in the installer. Please read the "Important Information" displayed during installation for information about SSL/TLS certificate validation and the running the "Install Certificates.command". These certificates are required to run some of the notebooks.
 
 ### 2. Install Git 
