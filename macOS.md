@@ -1,6 +1,7 @@
-Alternatively, skip steps 1-3 if you prefer to install Python 3 and Git on macOS manually.
+Alternatively, skip steps 1-3 if you prefer to manually install Python 3 and Git.
 
 ## 1. Install Xcode Command Line Tools
+
 ```bash
 xcode-select --install
 ```
@@ -10,9 +11,10 @@ xcode-select --install
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
-After you install it, follow the instructions from the Homebrew installation to set up.
+After you install it, follow the instructions from the Homebrew installation to set it up.
 
-## 3. Install dependencies
+## 3. Install Python and dependencies
+
 ```bash
 brew install python@3.9
 brew install protobuf
@@ -70,7 +72,7 @@ In Jupyter Lab, select a notebook from the file browser using the left sidebar. 
 
 ## Troubleshooting
 * For the webcam notebooks, please use Chrome/Firefox as the browser. Otherwise, you will notice flickering with Safari. 
-* The built-in webcam performance is very poor and have significant drop frame issues. The workaround is to use other webcams or create a virtual webcam with OBS (https://obsproject.com/). 
+* The built-in webcam performance is poor and has significant drop frame issues. The workaround is to use other webcams or create a virtual webcam with OBS (https://obsproject.com/). 
 * If you have Apple M1, please see the [community discussion page](https://github.com/openvinotoolkit/openvino_notebooks/discussions/10) about using Rosetta* 2. For example, there are known issues with the use of model optimizer, and thus you may need to convert the model on x86 machines in prior.
 
 * If you use Anaconda or Miniconda, see the [[Conda]] wiki page.
