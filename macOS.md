@@ -1,18 +1,24 @@
-Skip Steps 1 and 2 if you already installed Python 3 and Git on macOS using the `xcode-select --install` command.
+Alternatively, skip steps 1-3 if you prefer to install Python 3 and Git on macOS manually.
 
-### 1. Install Python
+## 1. Install Xcode Command Line Tools
+```bash
+xcode-select --install
+```
 
-* Download a Python installer from python.org. Choose Python 3.7, 3.8, 3.9 or 3.10. For example, this 3.7 installer: https://www.python.org/ftp/python/3.7.9/python-3.7.9-macosx10.9.pkg
-* Double click on the installer to run it, and follow the steps in the installer. Please read the "Important Information" displayed during installation for information about SSL/TLS certificate validation and the running the "Install Certificates.command". These certificates are required to run some of the notebooks.
+## 2. Install Homebrew
 
-### 2. Install Git 
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+After you install it, follow the instructions from the Homebrew installation to set up.
 
-* Download [Git](https://git-scm.com/download/mac) from [this link](https://sourceforge.net/projects/git-osx-installer/files/git-2.31.0-intel-universal-mavericks.dmg/download?use_mirror=autoselect)
-* Double click on the installer to run it, and follow the steps in the installer.
+## 3. Install dependencies
+```bash
+brew install python@3.9
+brew install protobuf
+```
 
-## 3. Install the Notebooks
-
-After installing Python 3 and Git, run each step below in a terminal. Note: If OpenVINO is installed globally, please do not run any of these commands in a terminal where setupvars.sh is sourced.
+Run each step below in a terminal. Note: If OpenVINO is installed globally, please do not run any of these commands in a terminal where setupvars.sh is sourced.
 
 ## 4. Create a Virtual Environment
 
