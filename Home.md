@@ -9,7 +9,7 @@ The [OpenVINO Notebooks README](https://github.com/openvinotoolkit/openvino_note
 These links go to pages that include instructions on how to install OpenVINO notebooks and all required software (including Python and Git)
 
 * [Windows](Windows)
-* [macOS](macOS)
+* [macOS](https://github.com/openvinotoolkit/openvino_notebooks/wiki/macOS-(x86-and-Apple-Silicon))
 * Linux
   * [Ubuntu](Ubuntu) 
   * [Red Hat, CentOS, Amazon Linux and Fedora](Red-Hat-and-CentOS)
