@@ -71,6 +71,7 @@ jupyter lab notebooks
 In Jupyter Lab, select a notebook from the file browser using the left sidebar. Each notebook is located in a subdirectory within the `notebooks` directory.
 
 ## Troubleshooting
+* For Apple Silicons, we have a number of bugs and issues that may remain open. Please do report these to our OpenVION Contrib Repos (https://github.com/openvinotoolkit/openvino_contrib) if you find any issues.
 * For the webcam notebooks, please use Chrome/Firefox as the browser. Otherwise, you will notice flickering with Safari. 
 * The built-in webcam performance is poor and has significant drop frame issues. The workaround is to use other webcams or create a virtual webcam with OBS (https://obsproject.com/). 
 * If you have Apple M1, please see the [community discussion page](https://github.com/openvinotoolkit/openvino_notebooks/discussions/10) about using Rosetta* 2. For example, there are known issues with the use of model optimizer, and thus you may need to convert the model on x86 machines in prior.
