@@ -27,3 +27,6 @@ These links go to pages that include instructions on how to install OpenVINO not
 ### Guide for Docker
 
 * [Installation using Docker](Docker)
+
+## Connect with us
+Visit this [page](https://github.com/openvinotoolkit/openvino_notebooks/wiki/Connect-with-us) to learn more on how to connect with us!
