@@ -11,9 +11,15 @@ Connect with us on LinkedIn to stay up to date on new features and tutorials in 
 |---|---|---|---|---|
 |[Ray](https://www.linkedin.com/in/raymondlo84/)|[Paula](https://www.linkedin.com/in/paula-ramos-41097319/)|[Adrian](https://www.linkedin.com/in/adrianboguszewski/)|[Anisha](https://www.linkedin.com/in/anisha-uday/)|[Zhuo](https://www.linkedin.com/in/wuzhuo/)|
 
-## OpenVINO Blog
+## OpenVINO Tutorials
+All OpenVINO Tutorials can be found in [this repository](https://github.com/openvinotoolkit/openvino_notebooks).
+
+## OpenVINO Highlights
 
 Visit our [blog](https://medium.com/openvino-toolkit) to learn more about OpenVINO.
+
+## Contribute
+If you want to contribute to OpenVINO, please read this [article](https://medium.com/openvino-toolkit/how-to-contribute-to-an-ai-open-source-project-c741f48e009e) or apply to [Google Summer of Code](https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code).
 
 ## Q&A
 
