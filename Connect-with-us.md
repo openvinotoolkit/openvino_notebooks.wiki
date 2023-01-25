@@ -1,7 +1,7 @@
 # Connect with us
 
 Hi! We are the Evangelism Team - a group of people experienced in AI. Our current role is to teach you what OpenVINO is and how to use it. We cover different regions, so please find "your evangelist" who is closest to you, and feel free to [connect with them](#linkedin) :)
-![image](https://user-images.githubusercontent.com/4547501/214562941-5bfc84a6-9ce0-497f-99f6-c66c5f412864.png)
+![image](https://user-images.githubusercontent.com/4547501/214565477-c7aed8d5-93f3-4804-b96f-249f72b9b50c.png)
 
 ## LinkedIn
 
