@@ -2,7 +2,7 @@ Skip Steps 1 and 2 if you already installed Python3 and Git on Windows.
 
 ## 1. Install Python
 
-> **NOTE:** The version of Python that is available in the Microsoft Store is not recommended. It may require installation of additional packages to work well with OpenVINO and the notebooks.
+> **NOTE:** ⚠️The version of Python that is available in the Microsoft Store is not recommended.⚠️ It may require installation of additional packages to work well with OpenVINO and the notebooks.
 
 * Download a Python installer from python.org. Choose Python 3.7, 3.8, 3.9 or 3.10 and make sure to pick a 64 bit version. For example, this 3.8 installer: 
 https://www.python.org/ftp/python/3.8.8/python-3.8.8-amd64.exe
