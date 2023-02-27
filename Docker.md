@@ -12,9 +12,16 @@ docker build -t openvino_notebooks .
 ```
 
 ## Step 2: Run the Docker Image
+### Command for CPU-only:
 ```
 docker run -it -p 8888:8888 openvino_notebooks
 ```
+
+### Command for CPU and GPU (requires system with integrated or discrete Intel GPU):
+```
+docker run -it --device=/dev/dri --group-add=$(stat -c "%g" /dev/dri/render* | head -n 1) -p 8888:8888 shm-size 8G openvino_notebooks
+```
+
 > **NOTE:** If you plan to run model training notebooks, allocate additional memory by running `docker run -it -p 8888:8888 --shm-size 8G openvino_notebooks`
 
 ## Step 3: Open Browser
