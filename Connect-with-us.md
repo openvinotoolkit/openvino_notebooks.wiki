@@ -1,15 +1,15 @@
 # Connect with us
 
 Hi! We are the Evangelism Team - a group of people experienced in AI. Our current role is to teach you what OpenVINO is and how to use it. We cover different regions, so please find "your evangelist" who is closest to you, and feel free to [connect with them](#linkedin) :)
-![image](https://user-images.githubusercontent.com/4547501/214566012-b1603284-585f-4ad1-99d4-442cf0c6d869.png)
+![evangelists](https://github.com/openvinotoolkit/openvino_notebooks/assets/4547501/fc466a81-e812-4d33-aefc-f96740ccd4fd)
 
 ## LinkedIn
 
 Connect with us on LinkedIn to stay up to date on new features and tutorials in OpenVINO.
 
-|[![ray](https://user-images.githubusercontent.com/4547501/213177285-ba5719b1-049b-43c9-81d9-e78025d4b7c8.png)](https://www.linkedin.com/in/raymondlo84/)|[![paula](https://user-images.githubusercontent.com/4547501/213177447-9fb587c5-3264-403b-94f4-4335773f1a74.png)](https://www.linkedin.com/in/paula-ramos-41097319/)|[![adrian](https://user-images.githubusercontent.com/4547501/213177401-1b93d6ed-045e-4026-977d-e9b0eb35c440.png)](https://www.linkedin.com/in/adrianboguszewski/)|[![anisha](https://user-images.githubusercontent.com/4547501/213177459-475459cb-5f92-442e-a765-f6f10ce174f5.png)](https://www.linkedin.com/in/anisha-uday/)|[![zhuo](https://user-images.githubusercontent.com/4547501/213177431-7ac6088d-0218-4b48-872d-3e6915d847fc.png)](https://www.linkedin.com/in/wuzhuo/)|
-|---|---|---|---|---|
-|[Ray](https://www.linkedin.com/in/raymondlo84/)|[Paula](https://www.linkedin.com/in/paula-ramos-41097319/)|[Adrian](https://www.linkedin.com/in/adrianboguszewski/)|[Anisha](https://www.linkedin.com/in/anisha-uday/)|[Zhuo](https://www.linkedin.com/in/wuzhuo/)|
+|[![ray](https://github.com/openvinotoolkit/openvino_notebooks/assets/4547501/9b1da5a3-ffb2-4eb7-8b86-1f14862a9c61)](https://www.linkedin.com/in/raymondlo84/)|[![ria](https://github.com/openvinotoolkit/openvino_notebooks/assets/4547501/b9629cd0-9e0c-4448-a6a9-64673e6d94b2)](https://www.linkedin.com/in/ria-cheruvu-54348a173/)|[![paula](https://github.com/openvinotoolkit/openvino_notebooks/assets/4547501/9499ac76-54fe-429a-b93e-7e2373e38a7c)](https://www.linkedin.com/in/paula-ramos-41097319/)|[![adrian](https://github.com/openvinotoolkit/openvino_notebooks/assets/4547501/3d031ee5-079c-49c3-8f49-719c4e8a0f91)](https://www.linkedin.com/in/adrianboguszewski/)|[![anisha](https://github.com/openvinotoolkit/openvino_notebooks/assets/4547501/161f7786-3259-44d6-9129-7fc226cdf3bd)](https://www.linkedin.com/in/anisha-uday/)|[![zhuo](https://github.com/openvinotoolkit/openvino_notebooks/assets/4547501/d2ec0d91-fdb6-4be2-abc3-81f76199c28b)](https://www.linkedin.com/in/wuzhuo/)|![ethan](https://github.com/openvinotoolkit/openvino_notebooks/assets/4547501/fc4c0519-ca8d-4449-aa89-2211de74f877g)|
+|---|---|---|---|---|---|---|
+|[Ray](https://www.linkedin.com/in/raymondlo84/)|[Ria](https://www.linkedin.com/in/ria-cheruvu-54348a173/)|[Paula](https://www.linkedin.com/in/paula-ramos-41097319/)|[Adrian](https://www.linkedin.com/in/adrianboguszewski/)|[Anisha](https://www.linkedin.com/in/anisha-uday/)|[Zhuo](https://www.linkedin.com/in/wuzhuo/)|Ethan|
 
 ## OpenVINO Tutorials
 All OpenVINO Tutorials can be found in [this repository](https://github.com/openvinotoolkit/openvino_notebooks).
