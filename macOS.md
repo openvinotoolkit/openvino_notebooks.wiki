@@ -56,6 +56,12 @@ pip install -r requirements.txt
 
 ## 8. Launch the Notebooks on Chrome or Firefox!
 
+To launch a single notebook, like the Monodepth notebook
+
+```bash
+jupyter lab notebooks/201-vision-monodepth/201-vision-monodepth.ipynb
+```
+
 To launch all notebooks in Jupyter Lab
 
 ```bash
