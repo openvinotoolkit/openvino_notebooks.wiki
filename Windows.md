@@ -13,7 +13,7 @@ https://www.python.org/ftp/python/3.8.8/python-3.8.8-amd64.exe
 * Download [GIT](https://git-scm.com/) from [this link](https://github.com/git-for-windows/git/releases/download/v2.35.1.windows.2/Git-2.35.1.2-64-bit.exe)
 * Double click on the installer to run it, and follow the steps in the installer.
 
-## 3. Install C++ Redistributable (For Python 3.8)
+## 3. Install C++ Redistributable (For Python >3.8)
 
 This step can be skipped for Python 3.7
 
