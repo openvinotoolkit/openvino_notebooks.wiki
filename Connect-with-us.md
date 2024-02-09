@@ -4,7 +4,7 @@ Hello, we're the AI Evangelist team at Intel! We’re a group of experts in AI s
 
 ## LinkedIn
 
-Find us on LinkedIn, and stay up to date on new features with OpenVINO.
+Find us on LinkedIn, and stay up to date on new OpenVINO toolkit features.
 
 | | | |
 |---|---|---|
