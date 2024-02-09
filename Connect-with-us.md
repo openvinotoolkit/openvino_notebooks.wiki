@@ -1,6 +1,4 @@
-# Connect with us
-
-Hello from the AI Evangelist team at Intel! We’re a group of experts in AI spread across the globe, and we aim to guide you through real-world use cases for the OpenVINO toolkit. Feel free to reach out to any of us, or choose the one closest to you!
+Hello, we're the AI Evangelist team at Intel! We’re a group of experts in AI spread across the globe, and we aim to guide you through real-world use cases for the OpenVINO toolkit. Feel free to reach out to any of us, or choose the one closest to you!
 
 ![evangelists](https://github.com/openvinotoolkit/openvino_notebooks/assets/138901786/c61fd656-4726-4724-bf76-545e1441b466)
 
