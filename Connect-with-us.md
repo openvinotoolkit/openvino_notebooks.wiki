@@ -20,10 +20,10 @@ Edge AI Reference Kits have resources like solution overview videos, technical h
 Use our Jupyter notebooks to jump-start your projects and apps, which can be found in this [repository](https://github.com/openvinotoolkit/openvino_notebooks).
 
 ## OpenVINO Medium Blog
-To read about the latest details and updates on OpenVINO, visit our [blog](https://medium.com/openvino-toolkit).
+To read about the latest details and updates on OpenVINO toolkit, visit our [blog](https://medium.com/openvino-toolkit).
 
 ## Contribute
-If you want to contribute to OpenVINO, please read this [article](https://medium.com/openvino-toolkit/how-to-contribute-to-an-ai-open-source-project-c741f48e009e).
+If you want to contribute to OpenVINO toolkit, please read this [article](https://medium.com/openvino-toolkit/how-to-contribute-to-an-ai-open-source-project-c741f48e009e).
 
 ## Troubleshooting and Resources
 - Open a [discussion topic](https://github.com/openvinotoolkit/openvino_notebooks/discussions)
