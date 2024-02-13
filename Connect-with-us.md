@@ -1,10 +1,4 @@
-Hello, we're the AI Evangelist team at Intel! We’re a group of experts in AI spread across the globe, and we aim to guide you through real-world use cases for the OpenVINO toolkit. Feel free to reach out to any of us, or choose the one closest to you!
-
-![evangelists](https://github.com/openvinotoolkit/openvino_notebooks/assets/138901786/4f3fed72-df99-45c3-b609-e7b12f507b5a)
-
-## LinkedIn
-
-Find us on LinkedIn, and stay up to date on new OpenVINO toolkit features.
+Hello, we're the AI Evangelist team at Intel! We’re a group of experts in AI spread across the globe, and we aim to guide you through real-world use cases for the OpenVINO toolkit. Feel free to reach out to any of us on Linkedin, or choose the one closest to you!
 
 | | | |
 |---|---|---|
@@ -14,7 +8,14 @@ Find us on LinkedIn, and stay up to date on new OpenVINO toolkit features.
 |**[Adrian Boguszewski](https://www.linkedin.com/in/adrianboguszewski/)** <br> Deep Learning Expert <br> (Swindon, United Kingdom) <br><br> MSc in Computer Science <br> 5+ years as DL Engineer|**[Anisha Udayakumar](https://www.linkedin.com/in/anisha-uday/)** <br> Anisha AI Innovation Consultant <br> (Bengaluru, India) <br><br> BTech in Civil Engineering <br> 5+ years as a Innovation Consultant|**[Zhuo Wu](https://www.linkedin.com/in/wuzhuo/)** <br> Professor and Research Scientist <br> (Shanghai, China) <br><br> PhD in Electronics <br> 15+ Years as a Researcher and Professor|
 
 ## OpenVINO Edge AI Reference Kits
-Edge AI Reference Kits have resources like solution overview videos, technical how-to videos, and step-by-step tutorials to help you start building your apps. Explore our [Edge AI Reference Kits](https://www.intel.com/content/www/us/en/developer/topic-technology/edge-5g/open-potential.html). 
+Edge AI Reference Kits have resources like solution overview videos, technical how-to videos, and step-by-step tutorials to help you start building your apps. Visit our page on [Edge AI Reference Kits](https://www.intel.com/content/www/us/en/developer/topic-technology/edge-5g/open-potential.html). 
+
+If you want to jump directly to the GitHub repositories of each kit, check them out here:
+
+- [Intelligent Queue Management](https://github.com/openvinotoolkit/openvino_notebooks/tree/recipes/recipes/intelligent_queue_management)
+- [Smart Meter Scanning](https://github.com/openvinotoolkit/openvino_notebooks/tree/recipes/recipes/meter_reader)
+- [Defect Detection](https://github.com/openvinotoolkit/openvino_notebooks/tree/recipes/recipes/defect_detection_anomalib)
+- [Automated Self-Checkout](https://github.com/openvinotoolkit/openvino_notebooks/tree/recipes/recipes/automated_self_checkout)
 
 ## OpenVINO Jupyter Notebooks
 Use our Jupyter notebooks to jump-start your projects and apps, which can be found in this [repository](https://github.com/openvinotoolkit/openvino_notebooks).
