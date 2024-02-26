@@ -64,10 +64,16 @@ To launch a single notebook, like the Monodepth notebook
 jupyter lab notebooks/201-vision-monodepth/201-vision-monodepth.ipynb
 ```
 
-To launch all notebooks in Jupyter Lab
+To launch all notebooks in Jupyter Lab (localhost only)
 
 ```bash
 jupyter lab notebooks
+```
+
+To launch all notebooks available from any host
+
+```bash
+jupyter lab notebooks --ip 0.0.0.0
 ```
 
 In Jupyter Lab, select a notebook from the file browser using the left sidebar. Each notebook is located in a subdirectory within the `notebooks` directory.
