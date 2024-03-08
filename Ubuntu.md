@@ -1,4 +1,4 @@
-## 1. Install Python, Git and GPU drivers (optional)
+## 1. Install Python, Git and GPU drivers 
 
 You may need to install some additional libraries on Ubuntu Linux. These steps work on a clean install of Ubuntu Desktop 20.04, and should also work on Ubuntu 22.04 and 20.10, and on Ubuntu Server.
 
