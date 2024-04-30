@@ -43,6 +43,11 @@ This step installs OpenVINO and dependencies like Jupyter Lab. First, upgrade pi
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
+> **NOTE:** ⚠️If you have connection issue on HuggingFace in PRC, please set-up the networking environment by following commands before launching notebooks:
+> ```bash
+> export HF_ENDPOINT=https://hf-mirror.com
+> ```
+> For more information, you can visit https://hf-mirror.com/
 
 ## 7. Launch the Notebooks!
 
