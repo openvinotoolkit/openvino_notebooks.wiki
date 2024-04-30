@@ -54,6 +54,12 @@ python -m pip install --upgrade pip wheel setuptools
 pip install -r requirements.txt
 ```
 
+> **NOTE:** ⚠️If you have connection issue on Hugging Face in PRC, please set-up the networking environment by following commands before launching notebooks:
+> ```bash
+> $env:HF_ENDPOINT = "https://hf-mirror.com"
+> ```
+
+
 ## 9. Launch the Notebooks!
 
 To launch a single notebook, like the Monodepth notebook
