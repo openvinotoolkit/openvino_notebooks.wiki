@@ -54,7 +54,7 @@ python -m pip install --upgrade pip wheel setuptools
 pip install -r requirements.txt
 ```
 
-> **NOTE:** ⚠️If you have connection issue on Hugging Face in PRC, please set-up the networking environment by following commands before launching notebooks, :
+> **NOTE:** ⚠️If you have connection issue on HuggingFace in PRC, please set-up the networking environment by following commands before launching notebooks:
 > ```bash
 > $env:HF_ENDPOINT = "https://hf-mirror.com"
 > ```
