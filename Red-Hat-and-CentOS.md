@@ -52,10 +52,10 @@ pip install -r requirements.txt
 
 ## 7. Launch the Notebooks!
 
-To launch a single notebook, like the Monodepth notebook
+To launch a single notebook, like the PyTorch to OpenVINO notebook
 
 ```bash
-jupyter notebook notebooks/201-vision-monodepth/201-vision-monodepth.ipynb
+jupyter lab notebooks/pytorch-to-openvino/pytorch-to-openvino.ipynb
 ```
 
 To launch all notebooks in Jupyter Lab
