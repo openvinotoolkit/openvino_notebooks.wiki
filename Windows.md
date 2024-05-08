@@ -63,6 +63,12 @@ pip install -r requirements.txt
 
 ## 9. Launch the Notebooks!
 
+To launch a single notebook, like the PyTorch to OpenVINO notebook
+
+```bash
+jupyter lab notebooks/pytorch-to-openvino/pytorch-to-openvino.ipynb
+```
+
 To launch all notebooks in Jupyter Lab (localhost only)
 
 ```bash
