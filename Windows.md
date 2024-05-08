@@ -63,12 +63,6 @@ pip install -r requirements.txt
 
 ## 9. Launch the Notebooks!
 
-To launch a single notebook, like the Monodepth notebook
-
-```bash
-jupyter lab notebooks/201-vision-monodepth/201-vision-monodepth.ipynb
-```
-
 To launch all notebooks in Jupyter Lab (localhost only)
 
 ```bash
