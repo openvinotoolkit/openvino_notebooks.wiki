@@ -10,7 +10,7 @@ https://www.python.org/ftp/python/3.10.11/python-3.10.11-amd64.exe
 
 ## 2. Install Git 
 
-* Download [GIT](https://git-scm.com/) from [this link](https://github.com/git-for-windows/git/releases/download/v2.35.1.windows.2/Git-2.35.1.2-64-bit.exe)
+* Download [GIT](https://git-scm.com/) from [this link](https://github.com/git-for-windows/git/releases/download/v2.45.1.windows.1/Git-2.45.1-64-bit.exe)
 * Double click on the installer to run it, and follow the steps in the installer.
 
 ## 3. Install C++ Redistributable
