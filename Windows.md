@@ -57,7 +57,7 @@ pip install -r requirements.txt
 > **NOTE:** ⚠️If you have connection issue on HuggingFace in PRC, please set-up the networking environment by following commands before launching notebooks:
 > ```bash
 > pip install -U huggingface_hub
-> $env:HF_ENDPOINT = "https://hf-mirror.com"
+> set HF_ENDPOINT = https://hf-mirror.com
 > ```
 > For more information, you can visit https://hf-mirror.com/
 
