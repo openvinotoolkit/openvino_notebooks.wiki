@@ -95,3 +95,5 @@ In Jupyter Lab, select a notebook from the file browser using the left sidebar. 
 * If you use Anaconda, you may need to add OpenVINO to your Windows PATH. See the [wiki/Conda](https://github.com/openvinotoolkit/openvino_notebooks/wiki/Conda) page.
 
 * If you see an error about needing to install C++, please either install [Microsoft Visual C++ Redistributable](https://visualstudio.microsoft.com/downloads/#microsoft-visual-c-redistributable-for-visual-studio-2019) or use Python 3.7, which does not have this requirement.
+
+* If you run into any dependencies issues or errors, we recommend reinstalling the entire virtual environment (i.e., delete the openvino_env folder and create a new one). Since packages are cached, it should not take very long to reset everything.  
