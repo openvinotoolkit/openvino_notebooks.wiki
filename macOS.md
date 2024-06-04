@@ -18,6 +18,9 @@ After you install it, follow the instructions from the Homebrew installation to 
 ```bash
 brew install python@3.9
 brew install protobuf
+
+#optional but recommendeded
+brew install ffmpeg
 ```
 
 Run each step below in a terminal. Note: If OpenVINO is installed globally, please do not run any of these commands in a terminal where setupvars.sh is sourced.
