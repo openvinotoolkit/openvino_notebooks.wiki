@@ -5,7 +5,7 @@ You may need to install some additional libraries on Ubuntu Linux. These steps w
 ```
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install python3-venv build-essential python3-dev git-all libgl1-mesa-dev
+sudo apt-get install python3-venv build-essential python3-dev git-all libgl1-mesa-dev ffmpeg
 ```
 
 If you have a CPU with an Intel Integrated Graphics Card, you can install the [Intel Graphics Compute Runtime](https://github.com/intel/compute-runtime) to enable inference on this device. The command for Ubuntu 20.04 is:
