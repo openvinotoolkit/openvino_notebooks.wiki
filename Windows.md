@@ -13,10 +13,15 @@ https://www.python.org/ftp/python/3.10.11/python-3.10.11-amd64.exe
 * Download [GIT](https://git-scm.com/) from [this link](https://github.com/git-for-windows/git/releases/download/v2.45.1.windows.1/Git-2.45.1-64-bit.exe)
 * Double click on the installer to run it, and follow the steps in the installer.
 
-## 3. Install C++ Redistributable
+## 3. Install C++ Redistributable, and FFMPEG (Optional)
 
 * Download [Microsoft Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x64.exe).
 * Double click on the installer to run it, and follow the steps in the installer.
+
+FFMPEG
+* Download FFMPEG binary from here (https://ffmpeg.org/download.html)
+* Set FFMPEG's path (e.g., C:\ffmpeg\bin) to the PATH environmental variable on Windows. 
+
 
 ## 4. Install the Notebooks
 
