@@ -1,3 +1,5 @@
+_For the latest version of this page, please visit https://github.com/openvinotoolkit/openvino_build_deploy/tree/master?tab=readme-ov-file#team_
+
 Hello, we're the AI Evangelist team at Intel! We’re a group of experts in AI spread across the globe, and we aim to guide you through real-world use cases for the OpenVINO toolkit. Feel free to reach out to any of us on Linkedin, or choose the one closest to you!
 
 | | | |
