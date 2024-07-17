@@ -20,6 +20,10 @@ Also, please follow the instructions discussed [here](https://github.com/openvin
 
 See the [documentation](https://github.com/intel/compute-runtime) for other installation methods and instructions for other versions.
 
+## 1.1 NPU Drivers for AI PCs
+Please see the [How to Run OpenVINO on Linux AI PC blog](https://medium.com/openvino-toolkit/how-to-run-openvino-on-a-linux-ai-pc-52083ce14a98) to learn how to install NPU driver on Linux. 
+
+
 ## 2. Install the Notebooks
 
 After installing Python 3 and Git, run each step below in a terminal. Note: If OpenVINO is installed globally, please do not run any of these commands in a terminal where setupvars.sh is sourced.
