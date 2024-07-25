@@ -89,7 +89,7 @@ jupyter lab notebooks --ip 0.0.0.0
 In Jupyter Lab, select a notebook from the file browser using the left sidebar. Each notebook is located in a subdirectory within the `notebooks` directory.
 
 ## Troubleshooting
-
+* If you have fbgemm.dll issue with optimum-cli, you can follow this thread on the potential fixes. [Failed to import pytorch fbgemm.dll or one of its dependencies is missing](https://discuss.pytorch.org/t/failed-to-import-pytorch-fbgemm-dll-or-one-of-its-dependencies-is-missing/201969)
 * If you have installed multiple versions of Python, use `py -3.10` when creating your virtual environment to specify a supported version (in this case 3.10).
 
 * If you use Anaconda, you may need to add OpenVINO to your Windows PATH. See the [wiki/Conda](https://github.com/openvinotoolkit/openvino_notebooks/wiki/Conda) page.
