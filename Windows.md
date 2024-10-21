@@ -89,6 +89,8 @@ jupyter lab notebooks --ip 0.0.0.0
 In Jupyter Lab, select a notebook from the file browser using the left sidebar. Each notebook is located in a subdirectory within the `notebooks` directory.
 
 ## Troubleshooting
+* Notebooks may have conflicting requirements (i.e., dependencies and versioning issues), and the best way to avoid such is to create a customer kernel for notebooks that have complex requirements. You can find how to create custom kernels for jupyter [here](https://doc.cocalc.com/howto/custom-jupyter-kernel.html). 
+
 * If you have fbgemm.dll issue with optimum-cli, you can follow this thread on the potential fixes. [Failed to import pytorch fbgemm.dll or one of its dependencies is missing](https://discuss.pytorch.org/t/failed-to-import-pytorch-fbgemm-dll-or-one-of-its-dependencies-is-missing/201969)
 * If you have installed multiple versions of Python, use `py -3.10` when creating your virtual environment to specify a supported version (in this case 3.10).
 
