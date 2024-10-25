@@ -16,7 +16,7 @@ https://www.python.org/ftp/python/3.10.11/python-3.10.11-amd64.exe
 
 ## 2. Install Drivers for GPU, and NPU (AI PC)
 
-We recommend "Clean Install" of the WHQL Certified GPU driver to ensure the underlying libraries are correctly installed. 
+We recommend A "Clean Install" of the WHQL Certified GPU driver to ensure the underlying libraries are correctly configured. 
 https://www.intel.com/content/www/us/en/download/785597/834050/intel-arc-iris-xe-graphics-windows.html
 
 Additionally, for AI PC users, please install the latest NPU driver (or last known working Intel® NPU Driver - Windows* 32.0.100.3053) to avoid any potential issues in compiling NPU kernels.
