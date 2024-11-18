@@ -23,9 +23,9 @@ Additionally, for AI PC users, please install the latest NPU driver (or last kno
 https://www.intel.com/content/www/us/en/download/794734/intel-npu-driver-windows.html
 
 
-## 3. Install C++ Redistributable, FFMPEG(Optional)
+## 3. Install C++ Redistributable (required), FFMPEG (optional)
 
-* Download [Microsoft Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x64.exe).
+* Download [Microsoft Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 * Double click on the installer to run it, and follow the steps in the installer.
 
 FFMPEG
